@@ -1,0 +1,90 @@
+/* Color Scheme */
+:root {
+    --primary-color: #005B9E;
+    --light-blue: #C6E8F9;
+    --dark-teal: #043E54;
+    --black: #000000;
+    --white: #ffffff;
+  }
+  
+  .navbar {
+    background-color: var(--primary-color);
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  }
+  
+  .navbar-logo {
+    display: flex;
+    align-items: center;
+  }
+  
+  .navbar-logo img {
+    height: 40px;
+    margin-right: 10px;
+  }
+  
+  .navbar-logo span {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--white);
+  }
+  
+  .navbar-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+  }
+  
+  .navbar-links li a {
+    text-decoration: none;
+    color: var(--white);
+    font-weight: 500;
+    transition: color 0.3s ease;
+  }
+  
+  .navbar-links li a:hover {
+    color: var(--light-blue);
+  }
+  
+  .navbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .btn-login {
+    background-color: var(--light-blue);
+    color: var(--dark-teal);
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  .btn-login:hover {
+    background-color: var(--white);
+    color: var(--primary-color);
+  }
+  
+  .btn-cart {
+    background-color: transparent;
+    border: 2px solid var(--white);
+    color: var(--white);
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  .btn-cart:hover {
+    background-color: var(--light-blue);
+    color: var(--dark-teal);
+  }
+  
